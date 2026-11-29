@@ -172,6 +172,7 @@ cifs-utils
 fido2-tools
 firewalld
 keyutils
+nitrux-apparmor-profiles
 policycoreutils
 safe-rm
 unused-net-protocols
