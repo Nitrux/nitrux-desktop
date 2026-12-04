@@ -127,6 +127,7 @@ dbus-openrc
 debugfs-openrc
 dmcrypt-openrc
 dnscrypt-openrc
+eacv2-openrc
 elogind-openrc
 eudev-openrc
 firewalld-openrc
